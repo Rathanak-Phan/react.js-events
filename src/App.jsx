@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import Search from './components/Search';
+import Login from './components/Login';
 
 function App() {
   const [ username, setUsername ] = useState("");
@@ -17,6 +18,7 @@ function App() {
         <input type="text" onChange={handleChange} className='border p-1'/>
         <p>Your username : {username}</p>
         <Search />
+        <Login />
       </div>
     </div>
   )
